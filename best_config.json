@@ -1,0 +1,86 @@
+{
+  "_wandb": {
+    "e": {
+      "km3cxi2bqfk46i99avxr4x6hx9xp98vp": {
+        "os": "Windows-11-10.0.26100-SP0",
+        "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+        "disk": {
+          "/": {
+            "used": "485449895936",
+            "total": "500104687616"
+          }
+        },
+        "host": "DESKTOP-FNIM6LC",
+        "root": "D:\\Ajay\\IITM\\Sem3\\Deep_learning\\Assignment1\\question2",
+        "email": "cs24m530@smail.iitm.ac.in",
+        "memory": {
+          "total": "33397133312"
+        },
+        "python": "CPython 3.12.10",
+        "program": "D:\\Ajay\\IITM\\Sem3\\Deep_learning\\Assignment1\\question2\\complete_train_code.py",
+        "codePath": "complete_train_code.py",
+        "writerId": "km3cxi2bqfk46i99avxr4x6hx9xp98vp",
+        "cpu_count": 8,
+        "gpu_count": 1,
+        "startedAt": "2025-10-26T13:06:05.101210Z",
+        "executable": "C:\\Users\\Ajay\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\python.exe",
+        "gpu_nvidia": [
+          {
+            "name": "NVIDIA GeForce RTX 4070 SUPER",
+            "uuid": "GPU-fb7af36e-5be4-8b0a-db89-a69a1b03be35",
+            "cudaCores": 7168,
+            "memoryTotal": "12878610432",
+            "architecture": "Ada"
+          }
+        ],
+        "cudaVersion": "12.6",
+        "codePathLocal": "complete_train_code.py",
+        "cpu_count_logical": 16
+      }
+    },
+    "m": [],
+    "t": {
+      "1": [
+        1,
+        41
+      ],
+      "2": [
+        1,
+        41
+      ],
+      "3": [
+        2,
+        14,
+        62
+      ],
+      "4": "3.12.10",
+      "5": "0.22.2",
+      "8": [
+        3
+      ],
+      "12": "0.22.2",
+      "13": "windows-amd64"
+    },
+    "cli_version": "0.22.2",
+    "python_version": "3.12.10"
+  },
+  "epochs": 50,
+  "n_holes": 2,
+  "optimizer": "sgd",
+  "activation": "relu",
+  "batch_size": 64,
+  "crop_padding": 8,
+  "cutout_length": 8,
+  "learning_rate": 0.008193038347374868,
+  "normalize_std": [
+    0.2023,
+    0.1994,
+    0.201
+  ],
+  "normalize_mean": [
+    0.4914,
+    0.4822,
+    0.4465
+  ],
+  "use_autoaugment": false
+}
